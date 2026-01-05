@@ -1,0 +1,11 @@
+# Virtual environment
+**/.venv/
+
+# Python Cache
+**/__pycache__/
+**/*.pyc
+
+# IDE files
+**/.idea/
+**/.vscode/
+**/.DS_Store
